@@ -80,6 +80,6 @@ video collection or NexGenKlick integration.
 
 ## Team Development Instructions
 
-See the [Backend and Database Integration Guide](API_GUIDE.md)
+See the [Backend and Database Integration Guide](API_Guide.md)
 for data fields, API endpoints, JSON structures and
 team responsibilities.
