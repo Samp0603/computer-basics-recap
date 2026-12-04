@@ -77,3 +77,9 @@ Fictional learner information only.
 
 No real resident data, login functionality, AI,
 video collection or NexGenKlick integration.
+
+## Team Development Instructions
+
+See the [Backend and Database Integration Guide](API_GUIDE.md)
+for data fields, API endpoints, JSON structures and
+team responsibilities.
